@@ -42,7 +42,7 @@ vim.keymap.set("n", "<leader>dh", "<cmd>CodeDiff history %<cr>", { desc = "File 
 vim.keymap.set("n", "<leader>dH", "<cmd>CodeDiff history<cr>", { desc = "File history (repo)" })
 
 -- Reload files changed on disk (e.g. by Claude Code in another pane).
--- Focus events don't reliably reach Neovim inside herdr/tmux, so also poll
+-- Focus events don't reliably reach Neovim inside multiplexers like tmux, so also poll
 -- every second. Only unmodified buffers are reloaded; ones with unsaved
 -- edits get a warning instead.
 vim.o.autoread = true
